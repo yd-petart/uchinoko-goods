@@ -2,429 +2,161 @@
 <html lang="ja">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>うちのこグッズ | 一生に一枚のメモリアルアート</title>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Noto+Serif+JP:wght@300;400&display=swap" rel="stylesheet">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>うちの子グッズ オーダー | yoda</title>
+<meta name="description" content="作品をオーダーいただいた方への特別なご案内です。">
+<meta property="og:title" content="うちの子グッズ オーダー">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://yd-petart.github.io/uchinoko-goods/cta-photo.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Noto+Sans+JP:wght@400;500;700&family=Noto+Serif+JP:wght@500;600&display=swap" rel="stylesheet">
 <style>
-  :root {
-    --cream: #f7f3ee;
-    --cream-dark: #ede7de;
-    --beige: #d9cfc3;
-    --sage: #8a9e8c;
-    --sage-light: #b8c9b9;
-    --brown: #7a6555;
-    --text-dark: #3a2e26;
-    --text-mid: #6b5a4e;
-    --text-light: #9a8878;
-    --gold: #b8956a;
-    --gold-light: #d4b896;
-  }
-  * { margin: 0; padding: 0; box-sizing: border-box; }
-  body { background-color: var(--cream); color: var(--text-dark); font-family: 'Noto Serif JP', serif; font-weight: 300; line-height: 1.9; overflow-x: hidden; }
-  body::before { content: ''; position: fixed; inset: 0; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.75' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='300' height='300' filter='url(%23n)' opacity='0.03'/%3E%3C/svg%3E"); pointer-events: none; z-index: 0; }
+:root{--ink:#4c4d4c;--green:#5d9d75;--light:#aacda5;--leaf:#e6f0e4;--cream:#fff;--beige:#faf5eb;--line:#e6dac3;--sun:#fcdb53;--serif:'Noto Serif JP','Hiragino Mincho ProN',serif;--en:'Marcellus',serif;--sans:'Noto Sans JP','Hiragino Sans',sans-serif}
+*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:64px;-webkit-text-size-adjust:100%}
+body{color:var(--ink);background:var(--cream);font:400 16px/2 var(--sans);letter-spacing:.03em;overflow-x:hidden}
+img,svg{display:block}img{width:100%;height:auto;object-fit:cover}ul,ol{list-style:none}a{color:inherit;text-decoration:none}button{font:inherit;color:inherit;border:0;cursor:pointer}:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+h1,h2,h3{font-family:var(--serif);font-weight:600;letter-spacing:.07em}h2{font-size:27px;line-height:1.7}
+.menu-btn{position:fixed;z-index:20;right:14px;top:14px;width:54px;height:54px;border-radius:50%;background:var(--green);box-shadow:0 3px 12px rgba(76,77,76,.2)}.menu-btn i{position:absolute;left:16px;top:26px;width:22px;height:2px;border-radius:2px;background:#fff;transition:transform .3s,opacity .3s}.menu-btn i:nth-child(1){transform:translateY(-7px)}.menu-btn i:nth-child(3){transform:translateY(7px)}.menu-btn[aria-expanded=true] i:nth-child(1){transform:rotate(45deg)}.menu-btn[aria-expanded=true] i:nth-child(2){opacity:0}.menu-btn[aria-expanded=true] i:nth-child(3){transform:rotate(-45deg)}
+.menu{position:fixed;z-index:19;top:78px;right:14px;width:252px;background:#fff;border-radius:14px;padding:12px 0;box-shadow:0 10px 34px rgba(76,77,60,.18)}.menu[hidden]{display:none}.menu a{display:block;padding:7px 24px;font-size:15px}
+.trail use:last-child{fill:var(--sun)}.trail{width:min(100%,430px);height:auto;fill:var(--light);overflow:visible}.js .trail use{opacity:0;transition:opacity .35s ease calc(var(--i)*.24s)}.js .trail.on use{opacity:1}
+.ht{padding:22px 22px 28px}.name{font:400 27px/1.25 var(--en);letter-spacing:.05em;color:var(--green)}.name span{display:block;font-size:19px;letter-spacing:.14em;margin-top:2px}
+h1{font-size:33px;line-height:1.7;margin-top:36px}.hp{position:relative}.hp img{height:min(460px,112vw);object-position:51.500% 60%}.hill{position:absolute;left:0;bottom:-1px;width:100%;height:58px;fill:var(--leaf)}
+.hm{background:var(--leaf);padding:8px 22px 76px}.hm .trail{margin:0 0 26px -22px;width:min(100% + 44px,430px);fill:var(--green)}.msg p{font:500 16px/2.2 var(--serif)}.msg p+p{margin-top:26px}.for{margin:30px 0 32px;font-size:15px;line-height:1.95}
+.btn{display:inline-block;background:var(--green);color:#fff;font-weight:700;font-size:19px;line-height:1.8;letter-spacing:.05em;padding:13px 30px;border-radius:12px;transition:background .3s}.btn:hover{background:#4c8963}
+.index{padding:78px 22px 26px}.pn{margin-top:10px;font-size:15px;line-height:1.9}.index ul{margin-top:22px}.index li+li{border-top:1px solid var(--line)}.index a{display:flex;align-items:center;gap:16px;padding:11px 0}.index img{width:78px;height:78px;flex:none}.index span{flex:1;font:600 17px/1.6 var(--serif)}.index b{font:500 17px/1.6 var(--serif)}
+.goods>.trail{margin:26px 0 30px}.goods>.r{margin-right:auto}.goods>.l{margin-left:auto}
+.main,.sub{aspect-ratio:1}.sub{width:86%;margin-top:10px}.iphone .sub,.mug .sub,.data .sub{margin-left:auto}.canvas .sub{width:100%}
+.tx{padding:24px 22px 0}.g h3{font-size:24px;line-height:1.6}.price{font:500 21px/1.75 var(--serif);margin-bottom:8px}.price span{font-size:15px;margin-right:10px}.tx p+p:not(.price):nth-of-type(n+3){margin-top:10px}.de{padding:20px 22px 0}
+details{border-top:1px solid var(--line);border-bottom:1px solid var(--line)}summary{list-style:none;cursor:pointer;position:relative;padding:14px 34px 14px 2px;font-weight:500;line-height:1.75;font-size:15px}summary::-webkit-details-marker{display:none}summary::before,summary::after{content:"";position:absolute;right:6px;top:50%;width:15px;height:2px;background:var(--green);transition:rotate .35s}summary::after{rotate:90deg}details[open]>summary::after{rotate:0deg}
+.more{padding:2px 2px 24px;font-size:15px;line-height:1.95}.more h4{font-size:15px;font-weight:700;margin:16px 0 4px}.more h4:first-child{margin-top:0}
+.dots li{position:relative;padding-left:1.1em;font-size:15px;line-height:1.95}.dots li+li{margin-top:8px}.dots li::before{content:"";position:absolute;left:.1em;top:.82em;width:6px;height:6px;border-radius:50%;background:var(--sun)}
+.colors{display:grid;grid-template-columns:1fr 1fr;gap:4px 10px;font-size:14.500px;margin:6px 0 4px}.colors li{display:flex;align-items:center;gap:8px;white-space:nowrap;letter-spacing:0}.colors i{flex:none;width:17px;height:17px;border-radius:50%;border:1px solid #d5d0c4}
+.c{padding:0 0 84px}
+.photos{background:var(--beige);padding:80px 0 84px}.pt{padding:0 22px 34px}.pt p{margin-top:14px;font:500 16px/2.1 var(--serif)}.cp{display:grid;grid-template-columns:1fr 1fr;gap:8px}.p1,.p4{grid-column:1/3}.p1{aspect-ratio:1}.p2,.p3{aspect-ratio:3/4}.p4{aspect-ratio:3/2;object-position:50% 62%}.photos .msg{padding:40px 22px 0}
+.flow{padding:84px 22px 80px}.flow ol{margin-top:30px}.flow li:not(.st){display:flex;gap:20px}.flow li>b{flex:none;width:44px;text-align:center;font:500 52px/1 var(--serif);color:var(--green);letter-spacing:0}.flow li h3{font-size:19px;line-height:1.7}.flow li p{font-size:15.500px;line-height:1.95;margin-top:4px}.st{height:70px}.st .trail{width:44px}
+.timing{margin-top:62px;background:var(--leaf);margin-inline:-22px;padding:46px 22px 48px}.timing h3{font-size:21px;line-height:1.8}.timing ul{margin:18px 0 20px}.timing li{padding:9px 0;line-height:1.8;font-size:15.500px}.timing li+li{border-top:1px solid var(--light)}.timing p{font-weight:500}
+.qa{padding:4px 22px 90px;display:grid;gap:72px}.faq{margin-top:18px}.faq details+details{border-top:0}.faq summary{color:var(--ink);font-size:15.500px}.qa .dots{margin-top:18px}
+.end{background:var(--leaf);text-align:center;padding-bottom:36px}.family{height:auto}.end .trail{margin:26px auto 26px;fill:var(--green)}.end h2{font-size:24px;line-height:2;padding:0 10px}.end p{margin:16px 0 26px}.end .foot{margin:54px 0 0;font-size:14px}.foot a{border-bottom:1px solid currentColor;padding-bottom:3px}
+.shop{padding:44px 22px 52px}.shop dl>div{padding:14px 2px;border-top:1px solid var(--line);font-size:15px;line-height:1.85}.shop dt{font-weight:700}.shop dd b{font-weight:700}.shop dd a{border-bottom:1px solid currentColor}
+.js .rv{opacity:0;transition:opacity 1.2s ease}.js .rv.on{opacity:1}
+@media(max-width:372px){body{font-size:15px}h1{font-size:30px}.g h3{font-size:22px}.tx p:not(.price){font-size:15px;letter-spacing:0}.btn{font-size:18.700px}.end h2{font-size:22px}.msg p{font-size:15px}.for{font-size:14px}.timing li{font-size:14.500px;letter-spacing:0}.faq summary{font-size:15px}}
+@media(min-width:760px){
+.sp{display:none}.shop{max-width:960px;margin-inline:auto;padding:56px 40px 64px}.shop dl>div{display:grid;grid-template-columns:250px 1fr;gap:24px}
+.menu-btn{right:32px;top:26px}.menu{right:32px;top:92px}h2{font-size:34px}
+.hero{display:grid;grid-template-columns:1fr 1.45fr;background:linear-gradient(var(--cream) 0 0)}.ht{padding:40px 20px 40px 6vw;align-self:center}.name{font-size:38px}.name span{font-size:25px}h1{font-size:clamp(32px,3.700vw,50px);margin-top:44px}.hp img{height:min(640px,78vh);min-height:460px}.hill{left:-80%;width:180%;height:90px}
+.hm{grid-column:1/3;display:grid;grid-template-columns:1fr 1fr;gap:0 60px;padding:26px 6vw 84px;align-items:center}.hm .trail{grid-row:1/4;margin:0;width:100%;max-width:520px}.for{margin:24px 0}.hm .btn{justify-self:start}
+.index,.goods,.photos>*,.flow,.qa{max-width:1080px;margin-inline:auto}.index{padding:110px 40px 40px}.index ul{display:grid;grid-template-columns:repeat(5,1fr);gap:18px;margin-top:36px}.index li+li{border:0}.index a{display:block;text-align:center}.index img{width:100%;height:auto;aspect-ratio:1;margin-bottom:10px}.index span,.index b{display:block;font-size:16px}
+.goods{padding:0 40px}.goods>.trail{margin-block:44px}.g{display:grid;grid-template-columns:1fr 1fr;gap:26px 50px}.ph{grid-column:1/3;display:grid;grid-template-columns:1fr 1fr;gap:16px}.sub{width:100%;margin:0}.blanket .main{order:2}.tx,.de{padding:0}.g h3{font-size:28px}.price{font-size:24px}.data{align-items:start;grid-template-rows:auto 1fr}.data .ph{grid-column:1;grid-row:1/3;display:block}.data .tx,.data .de{grid-column:2}
+.c{padding:0 0 120px}.photos{padding:110px 40px}.pt{padding:0 0 44px}.cp{grid-template-columns:2.1fr 1fr 1fr;grid-template-rows:auto 1fr;gap:14px}.p1{grid-column:1;grid-row:1/3}.p2,.p3{aspect-ratio:1}.p4{grid-column:2/4;aspect-ratio:auto;height:0;min-height:100%;object-position:50% 58%}.photos .msg{padding:54px 0 0}
+.flow{padding:120px 40px 60px;display:grid;grid-template-columns:1.2fr 1fr;gap:0 70px}.flow>h2{grid-column:1/3}.timing{margin:30px 0 0;align-self:start;padding:44px 40px}
+.qa{padding:50px 40px 130px;grid-template-columns:1fr 1fr;gap:70px}.end h2{font-size:32px}.end .trail{margin-block:44px}}
+@media(min-width:760px) and (max-width:1000px){h1{font-size:26px}.name{font-size:28px}.name span{font-size:19px}.g{gap:22px 30px}.flow{display:block}.timing{margin-top:50px}.index ul{gap:12px}.index span,.index b{font-size:14px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.js .rv,.js .trail use{opacity:1;transition:none}}
 
-  header { position: sticky; top: 0; z-index: 100; background: rgba(247,243,238,0.93); backdrop-filter: blur(8px); border-bottom: 1px solid var(--cream-dark); padding: 16px 40px; display: flex; justify-content: space-between; align-items: center; }
-  .header-brand { font-family: 'Cormorant Garamond', serif; font-size: 13px; letter-spacing: 0.18em; color: var(--text-mid); text-decoration: none; }
-  .header-title { font-size: 11px; letter-spacing: 0.2em; color: var(--text-light); text-transform: uppercase; }
-
-  /* ── ヒーロー ── */
-  .hero-photo { position: relative; width: 100%; height: 40vw; max-height: 400px; min-height: 180px; overflow: hidden; }
-  .hero-photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
-  .hero-photo .photo-placeholder { width: 100%; height: 100%; background: var(--cream-dark); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; color: var(--text-light); }
-  .hero-photo .photo-placeholder svg { width: 48px; height: 48px; opacity: 0.3; }
-  .hero-photo .photo-placeholder span { font-size: 12px; letter-spacing: 0.12em; opacity: 0.5; }
-  .hero-photo::after { display: none; }
-  .hero { position: relative; text-align: center; padding: 56px 24px 80px; }
-  .hero-line { width: 1px; height: 48px; background: linear-gradient(to bottom, transparent, var(--gold-light)); margin: 0 auto 28px; animation: fadeDown 1.2s ease forwards; opacity: 0; }
-  .hero-eyebrow { font-family: 'Cormorant Garamond', serif; font-size: 12px; letter-spacing: 0.3em; color: var(--gold); text-transform: uppercase; margin-bottom: 20px; animation: fadeUp 1s ease 0.3s forwards; opacity: 0; }
-  .hero h1 { font-weight: 300; font-size: clamp(28px, 6vw, 52px); line-height: 1.7; color: var(--text-dark); margin-bottom: 28px; animation: fadeUp 1s ease 0.5s forwards; opacity: 0; }
-  .hero h1 em { font-style: italic; font-family: 'Cormorant Garamond', serif; font-size: 1.15em; color: var(--gold); }
-  .hero-lead { font-size: 14px; color: var(--text-mid); line-height: 2.1; max-width: 480px; margin: 0 auto 36px; animation: fadeUp 1s ease 0.7s forwards; opacity: 0; }
-  .hero-badge { display: inline-block; border: 1px solid var(--beige); padding: 9px 20px; font-size: 12px; letter-spacing: 0.1em; color: var(--text-light); border-radius: 40px; animation: fadeUp 1s ease 0.9s forwards; opacity: 0; }
-  .hero-scroll { margin-top: 48px; display: flex; flex-direction: column; align-items: center; gap: 8px; animation: fadeUp 1s ease 1.1s forwards; opacity: 0; }
-  .hero-scroll span { font-size: 10px; letter-spacing: 0.2em; color: var(--text-light); text-transform: uppercase; }
-  .scroll-line { width: 1px; height: 36px; background: linear-gradient(to bottom, var(--gold-light), transparent); animation: scrollPulse 2s ease infinite; }
-  /* セクション共通 */
-  section { position: relative; z-index: 1; padding: 100px 24px; max-width: 900px; margin: 0 auto; }
-  .section-header { text-align: center; margin-bottom: 64px; }
-  .section-en { font-family: 'Cormorant Garamond', serif; font-size: 11px; letter-spacing: 0.3em; color: var(--gold); text-transform: uppercase; display: block; margin-bottom: 16px; }
-  .section-title { font-weight: 300; font-size: clamp(20px, 3vw, 28px); color: var(--text-dark); line-height: 1.7; }
-  .section-divider { width: 40px; height: 1px; background: var(--gold-light); margin: 24px auto 0; }
-
-  /* 帯 */
-  .band { background: var(--cream-dark); border-top: 1px solid var(--beige); border-bottom: 1px solid var(--beige); padding: 80px 24px; }
-  .band-inner { max-width: 700px; margin: 0 auto; text-align: center; }
-  .band-quote { font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: clamp(22px, 4vw, 34px); color: var(--text-mid); line-height: 1.8; margin-bottom: 20px; }
-  .band-author { font-size: 12px; letter-spacing: 0.2em; color: var(--text-light); }
-
-  /* グッズカード */
-  .goods-list { display: flex; flex-direction: column; gap: 48px; }
-  .goods-card { background: rgba(255,255,255,0.65); border: 1px solid var(--cream-dark); border-radius: 4px; overflow: hidden; transition: transform 0.3s ease, box-shadow 0.3s ease; }
-  .goods-card:hover { transform: translateY(-4px); box-shadow: 0 12px 40px rgba(122,101,85,0.12); }
-  .goods-card-inner { display: grid; grid-template-columns: 280px 1fr; }
-  .goods-imgs { display: grid; grid-template-rows: 1fr 1fr; gap: 3px; width: 280px; }
-  .goods-imgs .goods-img { width: 100%; aspect-ratio: 1/1; }
-  .goods-imgs-single .goods-img { width: 280px; aspect-ratio: 1/1; }
-  .goods-img { width: 100%; aspect-ratio: 1/1; background: var(--cream-dark); display: flex; align-items: center; justify-content: center; overflow: hidden; }
-  .goods-img img { width: 100%; height: 100%; object-fit: cover; }
-  .goods-img-placeholder { display: flex; flex-direction: column; align-items: center; gap: 10px; color: var(--text-light); }
-  .goods-img-placeholder svg { width: 36px; height: 36px; opacity: 0.4; }
-  .goods-img-placeholder span { font-size: 11px; letter-spacing: 0.1em; opacity: 0.5; }
-  .goods-body { padding: 32px; display: flex; flex-direction: column; gap: 16px; }
-  .goods-header { display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; flex-wrap: wrap; }
-  .goods-name { font-size: 17px; font-weight: 400; color: var(--text-dark); letter-spacing: 0.05em; }
-  .goods-price { font-family: 'Cormorant Garamond', serif; font-size: 22px; color: var(--gold); white-space: nowrap; }
-  .goods-lead { font-size: 14px; color: var(--text-mid); line-height: 2; }
-  .goods-detail { display: flex; flex-direction: column; gap: 12px; }
-  .goods-detail-block { border-top: 1px solid var(--cream-dark); padding-top: 12px; }
-  .goods-detail-title { font-size: 12px; letter-spacing: 0.18em; color: var(--gold); margin-bottom: 8px; }
-  .goods-detail-list { list-style: none; display: flex; flex-direction: column; gap: 6px; }
-  .goods-detail-list li { font-size: 13px; color: var(--text-light); line-height: 1.9; padding-left: 14px; position: relative; }
-  .goods-detail-list li::before { content: '·'; position: absolute; left: 0; color: var(--gold-light); }
-  .goods-tag { display: inline-block; margin-top: 4px; font-size: 10px; letter-spacing: 0.15em; color: var(--sage); border: 1px solid var(--sage-light); padding: 3px 10px; border-radius: 20px; align-self: flex-start; }
-
-  /* マグカップ色見本 */
-  .color-swatches { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-top: 8px; }
-  .swatch { display: flex; flex-direction: column; align-items: center; gap: 6px; }
-  .swatch-dot { width: 28px; height: 28px; border-radius: 50%; border: 1px solid rgba(0,0,0,0.08); }
-  .swatch-name { font-size: 11px; color: var(--text-light); letter-spacing: 0.05em; white-space: nowrap; }
-
-  /* ── お客様写真ギャラリー ── */
-  .gallery-wrap { padding: 100px 24px; max-width: 900px; margin: 0 auto; }
-  .gallery-message { text-align: center; margin-bottom: 40px; }
-  .gallery-message p { font-size: 14px; color: var(--text-mid); line-height: 2.1; }
-  .gallery-message .gallery-msg-lead { font-family: 'Noto Serif JP', serif; font-size: 17px; color: var(--text-dark); line-height: 2; display: block; margin-bottom: 12px; }
-  .gallery-message .gallery-msg-sub { font-size: 13px; color: var(--text-mid); line-height: 2.2; display: block; }
-  .gallery-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
-  .gallery-grid .gallery-main { grid-column: auto; grid-row: auto; }
-  .gallery-item { overflow: hidden; border-radius: 3px; background: var(--cream-dark); aspect-ratio: 1/1; }
-  .gallery-item.tall { aspect-ratio: 1/1; height: auto; }
-  .gallery-item img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 0.6s ease; }
-  .gallery-item:hover img { transform: scale(1.04); }
-  .gallery-placeholder { width: 100%; height: 100%; min-height: 200px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; color: var(--text-light); }
-  .gallery-placeholder svg { width: 32px; height: 32px; opacity: 0.3; }
-  .gallery-placeholder span { font-size: 11px; letter-spacing: 0.1em; opacity: 0.45; }
-  .gallery-caption { margin-top: 20px; text-align: center; font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 15px; color: var(--text-light); letter-spacing: 0.08em; }
-
-  /* ご注文タイミング */
-  .timing-block { margin-top: 40px; background: white; border: 1.5px solid var(--gold-light); border-radius: 6px; padding: 32px 36px; max-width: 600px; margin-left: auto; margin-right: auto; }
-  .timing-block-title { font-size: 11px; letter-spacing: 0.22em; color: var(--gold); margin-bottom: 20px; text-align: center; }
-  .timing-options { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
-  .timing-item { text-align: center; }
-  .timing-label { font-size: 13px; color: var(--text-mid); line-height: 1.9; }
-  .timing-label .timing-circle { font-size: 11px; color: var(--gold); margin-right: 3px; }
-  .timing-note { margin-top: 20px; text-align: center; font-size: 13px; color: var(--text-light); line-height: 2; border-top: 1px solid var(--cream-dark); padding-top: 16px; }
-
-  /* フロー */
-  .flow-list { display: flex; flex-direction: column; max-width: 600px; margin: 0 auto; }
-  .flow-item { display: grid; grid-template-columns: 60px 1fr; gap: 24px; align-items: start; padding: 32px 0; border-bottom: 1px solid var(--cream-dark); }
-  .flow-item:last-child { border-bottom: none; }
-  .flow-num { font-family: 'Cormorant Garamond', serif; font-size: 36px; color: var(--gold-light); line-height: 1; padding-top: 4px; }
-  .flow-title { font-size: 16px; font-weight: 400; color: var(--text-dark); margin-bottom: 6px; }
-  .flow-desc { font-size: 14px; color: var(--text-light); line-height: 1.9; }
-
-  /* FAQ */
-  .faq-list { max-width: 640px; margin: 0 auto; }
-  .faq-item { border-bottom: 1px solid var(--cream-dark); padding: 28px 0; }
-  .faq-q { font-size: 15px; font-weight: 400; color: var(--text-dark); margin-bottom: 12px; display: flex; align-items: flex-start; gap: 14px; }
-  .faq-q::before { content: 'Q'; font-family: 'Cormorant Garamond', serif; font-size: 18px; color: var(--gold); flex-shrink: 0; line-height: 1.2; }
-  .faq-a { font-size: 14px; color: var(--text-light); line-height: 2; padding-left: 28px; }
-
-  /* 注意事項 */
-  .notes { background: rgba(255,255,255,0.5); border: 1px solid var(--cream-dark); border-radius: 4px; padding: 32px 36px; max-width: 640px; margin: 0 auto; }
-  .notes-title { font-size: 12px; letter-spacing: 0.2em; color: var(--text-light); margin-bottom: 16px; }
-  .notes ul { list-style: none; display: flex; flex-direction: column; gap: 10px; }
-  .notes ul li { font-size: 13px; color: var(--text-light); line-height: 1.9; padding-left: 16px; position: relative; }
-  .notes ul li::before { content: '·'; position: absolute; left: 0; color: var(--gold-light); }
-
-  /* CTA前写真 */
-  .photo-cta-wrap { position: relative; overflow: hidden; max-height: 380px; }
-  .photo-cta-wrap img { width: 100%; height: 100%; max-height: 380px; object-fit: cover; display: block; }
-  .photo-cta-placeholder { width: 100%; height: 360px; background: var(--cream-dark); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; color: var(--text-light); }
-  .photo-cta-placeholder svg { width: 48px; height: 48px; opacity: 0.25; }
-  .photo-cta-placeholder span { font-size: 12px; letter-spacing: 0.1em; opacity: 0.4; }
-  .photo-cta-overlay { position: absolute; inset: 0; background: linear-gradient(to bottom, transparent 40%, rgba(247,243,238,0.85) 100%); }
-
-  /* CTA */
-  .cta-section { background: var(--cream-dark); border-top: 1px solid var(--beige); text-align: center; padding: 100px 24px; }
-  .cta-inner { max-width: 500px; margin: 0 auto; }
-  .cta-message { font-size: clamp(18px, 3vw, 26px); font-weight: 300; line-height: 1.9; color: var(--text-dark); margin-bottom: 16px; }
-  .cta-sub { font-size: 14px; color: var(--text-mid); line-height: 2; margin-bottom: 48px; }
-  .cta-btn { display: inline-block; background: var(--text-dark); color: var(--cream); text-decoration: none; padding: 18px 56px; font-size: 13px; letter-spacing: 0.2em; border-radius: 2px; transition: background 0.3s ease, transform 0.2s ease; }
-  .cta-btn:hover { background: var(--brown); transform: translateY(-2px); }
-  .cta-note { margin-top: 20px; font-size: 11px; color: var(--text-light); letter-spacing: 0.1em; }
-
-  footer { text-align: center; padding: 40px 24px; border-top: 1px solid var(--cream-dark); }
-  footer p { font-family: 'Cormorant Garamond', serif; font-size: 12px; letter-spacing: 0.2em; color: var(--text-light); }
-
-  @keyframes fadeUp { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
-  @keyframes fadeDown { from { opacity: 0; transform: translateY(-10px); } to { opacity: 1; transform: translateY(0); } }
-  @keyframes scrollPulse { 0%,100%{ opacity:0.3; } 50%{ opacity:1; } }
-  .reveal { opacity: 0; transform: translateY(24px); transition: opacity 0.8s ease, transform 0.8s ease; }
-  .reveal.visible { opacity: 1; transform: translateY(0); }
-
-  @media (max-width: 680px) {
-    header { padding: 14px 20px; }
-    .hero { padding: 40px 20px 64px; }
-    .hero-photo { height: 60vw; min-height: 200px; }
-    section { padding: 72px 20px; }
-    .goods-card-inner { grid-template-columns: 1fr; }
-    .goods-imgs { width: 100%; grid-template-rows: none; grid-template-columns: 1fr 1fr; }
-    .goods-imgs-single .goods-img { width: 100%; }
-    .goods-img { aspect-ratio: 4/3; }
-    .notes { padding: 24px 20px; }
-    .flow-item { grid-template-columns: 44px 1fr; gap: 16px; }
-    .timing-options { grid-template-columns: 1fr; gap: 12px; }
-    .gallery-grid { grid-template-columns: repeat(2, 1fr); gap: 6px; }
-  }
 </style>
 </head>
 <body>
-
-<header>
-  <a href="https://yd-petart.studio.site" class="header-brand">yoda pet art</a>
-  <span class="header-title">Uchi-no-ko Goods</span>
-</header>
-
-<!-- ヒーロー写真（横長・フル幅） -->
-<div class="hero-photo">
-  <img src="hero.jpg" alt="うちのこグッズ">
-</div>
-
-<!-- キャッチコピー -->
-<div class="hero">
-  <div class="hero-line"></div>
-  <p class="hero-eyebrow">Memorial Art Goods</p>
-  <h1>愛しいうちの子を、<br><em>もっと身近に。</em></h1>
-  <p class="hero-lead">
-    大切なペットのイラストを、毎日使えるグッズに。<br>
-    アートとして飾るだけでなく、<br>
-    暮らしの中でもっと感じてほしい。<br>
-    そんな想いを込めてつくりました。
-  </p>
-  <span class="hero-badge">こちらはイラストをオーダーいただいた方への特別なご案内です。</span>
-  <div class="hero-scroll">
-    <span>Scroll</span>
-    <div class="scroll-line"></div>
-  </div>
-</div>
-
-
-<section>
-  <div class="section-header reveal">
-    <span class="section-en">Goods Lineup</span>
-    <h2 class="section-title">グッズラインナップ</h2>
-    <div class="section-divider"></div>
-  </div>
-  <div class="goods-list">
-
-    <div class="goods-card reveal">
-      <div class="goods-card-inner">
-        <div class="goods-imgs"><div class="goods-img"><img src="goods-iphone.jpg" alt="iPhoneケース"></div><div class="goods-img"><img src="goods-iphone2.jpg" alt="iPhoneケース2"></div></div>
-        <div class="goods-body">
-          <div class="goods-header"><p class="goods-name">iPhoneケース（強化ガラスタイプ）</p><p class="goods-price">¥5,000</p></div>
-          <p class="goods-lead">光沢感がある「強化ガラスタイプ」。艶やかですっきりとしたデザイン。</p>
-          <div class="goods-detail">
-            <div class="goods-detail-block"><p class="goods-detail-title">強化ガラスタイプの特徴</p><ul class="goods-detail-list"><li>ガラスのツヤ感が美しい、薄型でコンパクトなケース。</li><li>イラスト部分は強化ガラスで保護されており、擦れや色あせから守られやすい仕様です。</li><li>落下などの強い衝撃や、取り外しの際に無理な力が加わるとガラス部分が割れる可能性があります。</li></ul></div>
-            <div class="goods-detail-block"><p class="goods-detail-title">デザインについて</p><ul class="goods-detail-list"><li>背景なしのシンプルなデザインに、お名前をお入れします。</li><li>基本的には縦型のデザインでお作りしますが、頭数や作画範囲によっては横型をご提案する場合がございます。</li><li>機種によってカメラ部分の露出範囲が異なるため（通常モデル・Pro・Airなど）、印刷できるエリアが変わります。ご注文の機種に合わせて、作家が最も美しく仕上がると感じるデザインで制作いたします。</li></ul></div>
-            <div class="goods-detail-block"><p class="goods-detail-title">対応機種について</p><ul class="goods-detail-list"><li>印刷所の都合により、古い機種は廃盤になる場合があり、最新機種の対応には半年ほどお時間をいただくことがあります。「私の機種は大丈夫？」と思ったら、どうぞお気軽にご連絡ください。</li></ul></div>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <div class="goods-card reveal">
-      <div class="goods-card-inner">
-        <div class="goods-imgs"><div class="goods-img"><img src="goods-blanket2.jpg" alt="ブランケット2"></div><div class="goods-img"><img src="goods-blanket.jpg" alt="ブランケット"></div></div>
-        <div class="goods-body">
-          <div class="goods-header"><p class="goods-name">ブランケット</p><p class="goods-price">¥9,500</p></div>
-          <p class="goods-lead">「うちの子をお膝に乗せてナデナデ」。ふわふわの肌触りで、包まれるたびに幸せな気持ちに。</p>
-          <div class="goods-detail">
-            <div class="goods-detail-block"><p class="goods-detail-title">素材・サイズ</p><ul class="goods-detail-list"><li>表面：なめらかな起毛マイクロファイバー、裏面：フェイクラビットファー素材。</li><li>サイズ：950mm × 630mm / 素材：ポリエステル95% / ポリウレタン5%</li></ul></div>
-            <div class="goods-detail-block"><p class="goods-detail-title">デザインについて</p><ul class="goods-detail-list"><li>正方形のキャンバスをご注文のお客様は、ブランケットの形に合わせて横長にアレンジいたします。</li><li>デザインは作家にお任せとなりますのでご了承くださいませ。</li></ul></div>
-            <div class="goods-detail-block"><p class="goods-detail-title">お取り扱いについて</p><ul class="goods-detail-list"><li>生地の特性上、数センチ程度の伸び縮みが発生する可能性があります。</li><li>日常的な洗濯は可能ですが、乾燥機の使用は色抜けの原因となるため非推奨です。</li><li>陰干しを推奨いたします。</li></ul></div>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <div class="goods-card reveal">
-      <div class="goods-card-inner">
-        <div class="goods-imgs"><div class="goods-img"><img src="goods-mug.jpg" alt="マグカップ"></div><div class="goods-img"><img src="goods-mug2.jpg" alt="マグカップ2"></div></div>
-        <div class="goods-body">
-          <div class="goods-header"><p class="goods-name">マグカップ</p><p class="goods-price">¥5,500</p></div>
-          <p class="goods-lead">うちの子と一緒に、ほっと一息。会社でも自宅でも、毎日使える愛しいマグカップ。</p>
-          <div class="goods-detail">
-            <div class="goods-detail-block"><p class="goods-detail-title">サイズ・仕様</p><ul class="goods-detail-list"><li>高さ95mm / 直径80mm / 容量330ml</li><li>表面・裏面ともにイラストをプリント。若干トリミング・アレンジする場合があります。</li><li>デザインの都合上、文字なしのデザインにてご用意させていただきます。</li></ul></div>
-            <div class="goods-detail-block">
-              <p class="goods-detail-title">内側と取手のカラー（9色からお選びください）</p>
-              <div class="color-swatches">
-                <div class="swatch"><div class="swatch-dot" style="background:#ffffff;"></div><span class="swatch-name">白</span></div>
-                <div class="swatch"><div class="swatch-dot" style="background:#2d5a3d;"></div><span class="swatch-name">ダークグリーン</span></div>
-                <div class="swatch"><div class="swatch-dot" style="background:#7db87d;"></div><span class="swatch-name">ライトグリーン</span></div>
-                <div class="swatch"><div class="swatch-dot" style="background:#f5d84e;"></div><span class="swatch-name">イエロー</span></div>
-                <div class="swatch"><div class="swatch-dot" style="background:#f4914a;"></div><span class="swatch-name">オレンジ</span></div>
-                <div class="swatch"><div class="swatch-dot" style="background:#d94040;"></div><span class="swatch-name">レッド</span></div>
-                <div class="swatch"><div class="swatch-dot" style="background:#f4b8a8;"></div><span class="swatch-name">ピーチ</span></div>
-                <div class="swatch"><div class="swatch-dot" style="background:#6dc4d4;"></div><span class="swatch-name">アクアブルー</span></div>
-                <div class="swatch"><div class="swatch-dot" style="background:#2b5fa8;"></div><span class="swatch-name">ロイヤルブルー</span></div>
-              </div>
-            </div>
-            <div class="goods-detail-block"><p class="goods-detail-title">お取り扱いについて</p><ul class="goods-detail-list"><li>電子レンジ使用OK（長時間の加熱は劣化の原因となります）</li><li>食器洗い洗浄機使用可。長持ちさせたい場合は冷水での手洗い推奨。</li><li>金たわしや粗いスポンジで強くこすると印刷が剥がれる可能性があります。</li><li>陶器への転写印刷のため、細部がややぼやけたり色味に若干の差異が生じる場合がございます。</li></ul></div>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <div class="goods-card reveal">
-      <div class="goods-card-inner">
-        <div class="goods-imgs"><div class="goods-img"><img src="goods-canvas2.jpg" alt="ミニキャンバス2"></div><div class="goods-img"><img src="goods-canvas.jpg" alt="ミニキャンバス"></div></div>
-        <div class="goods-body">
-          <div class="goods-header"><p class="goods-name">ミニキャンバス</p><p class="goods-price">正方形 ¥6,500 / 長方形 ¥6,200</p></div>
-          <p class="goods-lead">デスクや棚にちょこんと飾れる可愛らしいミニキャンバス。プレゼントとしてもお選びいただいています。</p>
-          <div class="goods-detail">
-            <div class="goods-detail-block"><p class="goods-detail-title">サイズ</p><ul class="goods-detail-list"><li>正方形：18cm × 18cm（厚み約2cm）壁掛け金具＆紐付き</li><li>長方形：18cm × 14cm（厚み約2cm）壁掛け金具＆紐付き</li></ul></div>
-            <div class="goods-detail-block"><p class="goods-detail-title">注意事項</p><ul class="goods-detail-list"><li>イラストを縮小しますので、線の細部がややぼやけて見えたり色味に若干の違いが生じる場合がございます。</li></ul></div>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <div class="goods-card reveal">
-      <div class="goods-card-inner">
-        <div class="goods-imgs-single"><div class="goods-img"><img src="goods-data.jpg" alt="画像データ"></div></div>
-        <div class="goods-body">
-          <div class="goods-header"><p class="goods-name">原寸サイズ画像データ</p><p class="goods-price">¥3,000</p></div>
-          <p class="goods-lead">デスクトップの壁紙・印刷・グッズ自作など、自由にご活用いただけます。</p>
-          <div class="goods-detail">
-            <div class="goods-detail-block"><p class="goods-detail-title">データについて</p><ul class="goods-detail-list"><li>データ形式：JPEG</li><li>Mサイズキャンバスの場合は5,000px × 5,000px程度。</li><li>Googleドライブの専用URLにてお渡しします。</li></ul></div>
-            <div class="goods-detail-block"><p class="goods-detail-title">注意事項</p><ul class="goods-detail-list"><li>二次加工・二次配布・販売・商用利用は禁止となります。</li></ul></div>
-          </div>
-        </div>
-      </div>
-    </div>
-
-  </div>
+<script>document.documentElement.classList.add('js')</script>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="paw" viewBox="0 0 40 40"><ellipse cx="20" cy="27" rx="9.500" ry="8"/><ellipse cx="7.500" cy="18" rx="4" ry="5.500" transform="rotate(-22 7.500 18)"/><ellipse cx="15" cy="10.500" rx="4.200" ry="6"/><ellipse cx="25" cy="10.500" rx="4.200" ry="6"/><ellipse cx="32.500" cy="18" rx="4" ry="5.500" transform="rotate(22 32.500 18)"/></symbol></svg>
+<button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu" aria-label="メニュー"><i></i><i></i><i></i></button>
+<nav class="menu" id="menu" hidden><a href="#goods">グッズ一覧</a><a href="#photos">お客様のお写真</a><a href="#flow">ご注文の流れ</a><a href="#faq">よくあるご質問</a><a href="#notes">注意事項</a><a href="#shop">特定商取引法に基づく表記</a><a href="https://yd-petart.studio.site">yodaのホームページ</a></nav>
+<main id="top">
+<section class="hero">
+  <div class="ht"><p class="name">Uchinoko Goods<span>Order</span></p>
+  <h1>愛しいうちの子を<br>もっと身近に</h1></div>
+  <div class="hp"><img src="hero.jpg" alt="ミニキャンバスと3頭のワンちゃん"><svg class="hill" viewBox="0 0 1200 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 74C260 6 620 -4 1200 96V121H0Z"/></svg></div>
+  <div class="hm"><svg class="trail r" viewBox="0 0 375 150" aria-hidden="true"><use href="#paw" style="--i:0" width="21" height="21" transform="translate(55.9 13.0) rotate(172) translate(-10.5 -10.5)"/><use href="#paw" style="--i:1" width="21" height="21" transform="translate(52.8 48.7) rotate(143) translate(-10.5 -10.5)"/><use href="#paw" style="--i:2" width="21" height="21" transform="translate(87.6 55.0) rotate(112) translate(-10.5 -10.5)"/><use href="#paw" style="--i:3" width="21" height="21" transform="translate(114.3 78.3) rotate(99) translate(-10.5 -10.5)"/><use href="#paw" style="--i:4" width="21" height="21" transform="translate(148.5 66.0) rotate(94) translate(-10.5 -10.5)"/><use href="#paw" style="--i:5" width="21" height="21" transform="translate(178.6 84.2) rotate(94) translate(-10.5 -10.5)"/><use href="#paw" style="--i:6" width="21" height="21" transform="translate(212.3 71.4) rotate(97) translate(-10.5 -10.5)"/><use href="#paw" style="--i:7" width="21" height="21" transform="translate(240.9 92.8) rotate(104) translate(-10.5 -10.5)"/><use href="#paw" style="--i:8" width="21" height="21" transform="translate(276.7 88.3) rotate(115) translate(-10.5 -10.5)"/><use href="#paw" style="--i:9" width="21" height="21" transform="translate(295.5 118.6) rotate(130) translate(-10.5 -10.5)"/><use href="#paw" style="--i:10" width="21" height="21" transform="translate(328.5 131.4) rotate(145) translate(-10.5 -10.5)"/></svg>
+  <div class="msg rv"><p>大切なうちの子の作品を、<br>毎日使えるグッズに。</p><p>アートとして飾るだけでなく、<br>暮らしの中でもっと感じてほしい。<br>そんな想いを込めてつくりました。</p></div>
+  <p class="for rv">こちらは作品をオーダーいただいた方への<br>特別なご案内です。</p>
+  <a class="btn" href="https://lin.ee/y6cB8t5">公式LINEでお申し込み</a></div>
 </section>
-
-<!-- お客様写真ギャラリー -->
-<div class="band">
-  <div class="gallery-wrap">
-    <div class="section-header reveal">
-      <span class="section-en">Customer's Photos</span>
-      <h2 class="section-title">うちのこと、一緒に。</h2>
-      <div class="section-divider"></div>
-    </div>
-    <div class="gallery-message reveal">
-      <p>
-        <span class="gallery-msg-lead">こんなにも愛おしいお写真をシェアしてくださり、<br>本当にありがとうございます。</span>
-        <span class="gallery-msg-sub">うちのこと共に過ごす日常の一コマに、私がお作りしたグッズが寄り添っている姿を見せていただけること、作家として胸がいっぱいになります。うちのこと過ごす毎日が、いつまでも温かく幸せなものでありますように。</span>
-      </p>
-    </div>
-    <div class="gallery-grid reveal">
-      <div class="gallery-item tall gallery-main">
-        <img src="customer-a.jpg" alt="お客様写真">
-      </div>
-      <div class="gallery-item">
-        <img src="customer-b.jpg" alt="お客様写真">
-      </div>
-      <div class="gallery-item">
-        <img src="customer-d.jpg" alt="お客様写真">
-      </div>
-      <div class="gallery-item">
-        <img src="customer-c.jpg" alt="お客様写真">
-      </div>
-    </div>
-
-  </div>
-</div>
-
-<!-- ご注文の流れ -->
-<section>
-  <div class="section-header reveal">
-    <span class="section-en">How to Order</span>
-    <h2 class="section-title">ご注文の流れ</h2>
-    <div class="section-divider"></div>
-  </div>
-  <div class="flow-list">
-    <div class="flow-item reveal"><div class="flow-num">01</div><div><p class="flow-title">公式LINEからお申し込み</p><p class="flow-desc">ご希望のグッズ名と個数をメッセージでお知らせください。iPhoneケースの場合は、機種名もお伝えください。</p></div></div>
-    <div class="flow-item reveal"><div class="flow-num">02</div><div><p class="flow-title">銀行振込でお支払い</p><p class="flow-desc">お支払いは銀行振込のみとなります。ご入金確認後、制作・発送の準備をすすめます。</p></div></div>
-    <div class="flow-item reveal"><div class="flow-num">03</div><div><p class="flow-title">約3週間でお届け</p><p class="flow-desc">送料無料でお届けします。キャンバスと同時のご注文は同梱してお届けします。</p></div></div>
-  </div>
-
-  <div class="timing-block reveal">
-    <p class="timing-block-title">ご注文のタイミングは、いつでもOKです</p>
-    <div class="timing-options">
-      <div class="timing-item">
-        <p class="timing-label"><span class="timing-circle">①</span>イラストオーダー時に<br>キャンバスと一緒に</p>
-      </div>
-      <div class="timing-item">
-        <p class="timing-label"><span class="timing-circle">②</span>イラスト完成後、<br>完成画を確認してから</p>
-      </div>
-      <div class="timing-item">
-        <p class="timing-label"><span class="timing-circle">③</span>必要になった<br>タイミングでいつでも</p>
-      </div>
-    </div>
-    <p class="timing-note">ご注文期限：イラスト完成日より2年以内</p>
-  </div>
-
-  <!-- FAQ -->
-  <div style="margin-top: 80px;">
-    <div class="section-header reveal">
-      <span class="section-en">FAQ</span>
-      <h2 class="section-title">よくあるご質問</h2>
-      <div class="section-divider"></div>
-    </div>
-    <div class="faq-list">
-      <div class="faq-item reveal"><p class="faq-q">デザインのリクエストはできますか？</p><p class="faq-a">基本的にグッズのデザインは作家にお任せとなります。ご要望がある場合はデザイン料3,000円〜にて承りますのでご相談ください。デザイン案や修正などご要望が重なる度に追加料金が発生しますのでご了承ください。</p></div>
-      <div class="faq-item reveal"><p class="faq-q">ラッピングはできますか？</p><p class="faq-a">印刷所からの直送となる場合があるため、ラッピングサービスは承っておりません。あらかじめご了承ください。</p></div>
-      <div class="faq-item reveal"><p class="faq-q">注文できる期限はありますか？</p><p class="faq-a">イラスト完成日より2年以内にご注文いただけます。</p></div>
-      <div class="faq-item reveal"><p class="faq-q">対応しているiPhoneの機種は？</p><p class="faq-a">古い機種や最新機種にはお取り扱いがない場合がございます。現在のラインナップをお知らせしますので、お気軽にお問い合わせください。</p></div>
-    </div>
-  </div>
-
-  <div style="margin-top: 64px;" class="reveal">
-    <div class="notes">
-      <p class="notes-title">注意事項</p>
-      <ul>
-        <li>印刷物のため、キャンバスや画面で見るイラストと比べ若干色味が異なる場合がございます。</li>
-        <li>「うちのこグッズ」は、日常の中にアートを取り入れることをコンセプトにご提供している製品です。印刷の精密さや耐久性を重視される方にはご希望に添えない場合がございます。</li>
-        <li>イラストを縮小して印刷するため、細部の鮮明さが若干失われる可能性があります。</li>
+<section class="index"><h2 id="goods" class="rv">グッズ一覧</h2><p class="pn rv">価格はすべて税込・送料無料です。<br>お客様のご都合による返品・交換は<br class="sp">お受けしておりません。</p><ul class="rv"><li><a href="#iphone"><img src="goods-iphone.jpg" alt=""><span>iPhoneケース</span><b>¥5,000</b></a></li><li><a href="#blanket"><img src="goods-blanket.jpg" alt=""><span>ブランケット</span><b>¥9,500</b></a></li><li><a href="#mug"><img src="goods-mug2.jpg" alt=""><span>マグカップ</span><b>¥5,500</b></a></li><li><a href="#canvas"><img src="goods-canvas2.jpg" alt=""><span>ミニキャンバス</span><b>¥6,200〜</b></a></li><li><a href="#data"><img src="goods-data.jpg" alt=""><span>画像データ</span><b>¥3,000</b></a></li></ul></section>
+<section class="goods">
+<svg class="trail l" viewBox="0 0 375 150" aria-hidden="true"><use href="#paw" style="--i:0" width="21" height="21" transform="translate(333.7 16.1) rotate(195) translate(-10.5 -10.5)"/><use href="#paw" style="--i:1" width="21" height="21" transform="translate(306.1 36.9) rotate(220) translate(-10.5 -10.5)"/><use href="#paw" style="--i:2" width="21" height="21" transform="translate(290.2 68.0) rotate(245) translate(-10.5 -10.5)"/><use href="#paw" style="--i:3" width="21" height="21" transform="translate(255.0 62.2) rotate(259) translate(-10.5 -10.5)"/><use href="#paw" style="--i:4" width="21" height="21" transform="translate(225.7 82.6) rotate(264) translate(-10.5 -10.5)"/><use href="#paw" style="--i:5" width="21" height="21" transform="translate(192.9 69.5) rotate(265) translate(-10.5 -10.5)"/><use href="#paw" style="--i:6" width="21" height="21" transform="translate(162.8 88.8) rotate(262) translate(-10.5 -10.5)"/><use href="#paw" style="--i:7" width="21" height="21" transform="translate(128.6 78.8) rotate(256) translate(-10.5 -10.5)"/><use href="#paw" style="--i:8" width="21" height="21" transform="translate(103.6 103.8) rotate(246) translate(-10.5 -10.5)"/><use href="#paw" style="--i:9" width="21" height="21" transform="translate(68.5 106.4) rotate(231) translate(-10.5 -10.5)"/><use href="#paw" style="--i:10" width="21" height="21" transform="translate(58.5 140.6) rotate(215) translate(-10.5 -10.5)"/></svg>
+<article class="g iphone" id="iphone"><div class="ph"><img class="main rv" src="goods-iphone.jpg" alt="iPhoneケースの正面" loading="lazy"><img class="sub rv" src="goods-iphone2.jpg" alt="iPhoneケースの側面" loading="lazy"></div><div class="tx rv"><h3>iPhoneケース</h3><p class="price">¥5,000</p><p>光沢感がある「強化ガラスタイプ」。<br>艶やかですっきりとしたデザイン。</p></div><div class="de rv"><details><summary>くわしい説明を見る</summary><div class="more">
+            <h4>強化ガラスタイプの特徴</h4>
+            <ul class="dots"><li>ガラスのツヤ感が美しい、薄型でコンパクトなケース。</li><li>作品の部分は強化ガラスで保護されており、擦れや色あせから守られやすい仕様です。</li><li>落下などの強い衝撃や、取り外しの際に無理な力が加わるとガラス部分が割れる可能性があります。</li></ul>
+            <h4>デザインについて</h4>
+            <ul class="dots"><li>背景なしのシンプルなデザインに、お名前をお入れします。</li><li>基本的には縦型のデザインでお作りしますが、頭数や作画範囲によっては横型をご提案する場合がございます。</li><li>機種によってカメラ部分の露出範囲が異なるため（通常モデル・Pro・Airなど）、印刷できるエリアが変わります。ご注文の機種に合わせて、作家が最も美しく仕上がると感じるデザインで制作いたします。</li></ul>
+            <h4>対応機種について</h4>
+            <ul class="dots"><li>印刷所の都合により、古い機種は廃盤になる場合があり、最新機種の対応には半年ほどお時間をいただくことがあります。「私の機種は大丈夫？」と思ったら、どうぞお気軽にご連絡ください。</li></ul>
+          </div></details></div></article>
+<svg class="trail r" viewBox="0 0 375 150" aria-hidden="true"><use href="#paw" style="--i:0" width="21" height="21" transform="translate(55.9 13.0) rotate(172) translate(-10.5 -10.5)"/><use href="#paw" style="--i:1" width="21" height="21" transform="translate(52.8 48.7) rotate(143) translate(-10.5 -10.5)"/><use href="#paw" style="--i:2" width="21" height="21" transform="translate(87.6 55.0) rotate(112) translate(-10.5 -10.5)"/><use href="#paw" style="--i:3" width="21" height="21" transform="translate(114.3 78.3) rotate(99) translate(-10.5 -10.5)"/><use href="#paw" style="--i:4" width="21" height="21" transform="translate(148.5 66.0) rotate(94) translate(-10.5 -10.5)"/><use href="#paw" style="--i:5" width="21" height="21" transform="translate(178.6 84.2) rotate(94) translate(-10.5 -10.5)"/><use href="#paw" style="--i:6" width="21" height="21" transform="translate(212.3 71.4) rotate(97) translate(-10.5 -10.5)"/><use href="#paw" style="--i:7" width="21" height="21" transform="translate(240.9 92.8) rotate(104) translate(-10.5 -10.5)"/><use href="#paw" style="--i:8" width="21" height="21" transform="translate(276.7 88.3) rotate(115) translate(-10.5 -10.5)"/><use href="#paw" style="--i:9" width="21" height="21" transform="translate(295.5 118.6) rotate(130) translate(-10.5 -10.5)"/><use href="#paw" style="--i:10" width="21" height="21" transform="translate(328.5 131.4) rotate(145) translate(-10.5 -10.5)"/></svg>
+<article class="g blanket" id="blanket"><div class="ph"><img class="main rv" src="goods-blanket.jpg" alt="ブランケットとワンちゃん" loading="lazy"><img class="sub rv" src="goods-blanket2.jpg" alt="ブランケットの表面と裏面" loading="lazy"></div><div class="tx rv"><h3>ブランケット</h3><p class="price">¥9,500</p><p>「うちの子を<br>お膝に乗せてナデナデ」</p><p>ふわふわの肌触りで、<br>包まれるたびに幸せな気持ちに。</p></div><div class="de rv"><details><summary>くわしい説明を見る</summary><div class="more">
+            <h4>素材・サイズ</h4>
+            <ul class="dots"><li>表面：なめらかな起毛マイクロファイバー、裏面：フェイクラビットファー素材。</li><li>サイズ：950mm × 630mm / 素材：ポリエステル95% / ポリウレタン5%</li></ul>
+            <h4>デザインについて</h4>
+            <ul class="dots"><li>正方形のキャンバスをご注文のお客様は、ブランケットの形に合わせて横長にアレンジいたします。</li><li>デザインは作家にお任せとなりますのでご了承くださいませ。</li></ul>
+            <h4>お取り扱いについて</h4>
+            <ul class="dots"><li>生地の特性上、数センチ程度の伸び縮みが発生する可能性があります。</li><li>日常的な洗濯は可能ですが、乾燥機の使用は色抜けの原因となるため非推奨です。</li><li>陰干しを推奨いたします。</li></ul>
+          </div></details></div></article>
+<svg class="trail l" viewBox="0 0 375 150" aria-hidden="true"><use href="#paw" style="--i:0" width="21" height="21" transform="translate(333.7 16.1) rotate(195) translate(-10.5 -10.5)"/><use href="#paw" style="--i:1" width="21" height="21" transform="translate(306.1 36.9) rotate(220) translate(-10.5 -10.5)"/><use href="#paw" style="--i:2" width="21" height="21" transform="translate(290.2 68.0) rotate(245) translate(-10.5 -10.5)"/><use href="#paw" style="--i:3" width="21" height="21" transform="translate(255.0 62.2) rotate(259) translate(-10.5 -10.5)"/><use href="#paw" style="--i:4" width="21" height="21" transform="translate(225.7 82.6) rotate(264) translate(-10.5 -10.5)"/><use href="#paw" style="--i:5" width="21" height="21" transform="translate(192.9 69.5) rotate(265) translate(-10.5 -10.5)"/><use href="#paw" style="--i:6" width="21" height="21" transform="translate(162.8 88.8) rotate(262) translate(-10.5 -10.5)"/><use href="#paw" style="--i:7" width="21" height="21" transform="translate(128.6 78.8) rotate(256) translate(-10.5 -10.5)"/><use href="#paw" style="--i:8" width="21" height="21" transform="translate(103.6 103.8) rotate(246) translate(-10.5 -10.5)"/><use href="#paw" style="--i:9" width="21" height="21" transform="translate(68.5 106.4) rotate(231) translate(-10.5 -10.5)"/><use href="#paw" style="--i:10" width="21" height="21" transform="translate(58.5 140.6) rotate(215) translate(-10.5 -10.5)"/></svg>
+<article class="g mug" id="mug"><div class="ph"><img class="main rv" src="goods-mug2.jpg" alt="マグカップの内側" loading="lazy"><img class="sub rv" src="goods-mug.jpg" alt="マグカップの側面" loading="lazy"></div><div class="tx rv"><h3>マグカップ</h3><p class="price">¥5,500</p><p>うちの子と一緒に、ほっと一息。</p><p>会社でも自宅でも、<br>毎日使える愛しいマグカップ。</p></div><div class="de rv"><details><summary>くわしい説明・カラーを見る</summary><div class="more">
+            <h4>サイズ・仕様</h4>
+            <ul class="dots"><li>高さ95mm / 直径80mm / 容量330ml</li><li>表面・裏面ともに作品をプリント。若干トリミング・アレンジする場合があります。</li><li>デザインの都合上、文字なしのデザインにてご用意させていただきます。</li></ul>
+            <h4>内側と取手のカラー<br>（9色からお選びください）</h4>
+            <ul class="colors"><li><i style="background:#fff"></i>白</li><li><i style="background:#2d5a3d"></i>ダークグリーン</li><li><i style="background:#7db87d"></i>ライトグリーン</li><li><i style="background:#f5d84e"></i>イエロー</li><li><i style="background:#f4914a"></i>オレンジ</li><li><i style="background:#d94040"></i>レッド</li><li><i style="background:#f4b8a8"></i>ピーチ</li><li><i style="background:#6dc4d4"></i>アクアブルー</li><li><i style="background:#2b5fa8"></i>ロイヤルブルー</li></ul>
+            <h4>お取り扱いについて</h4>
+            <ul class="dots"><li>電子レンジ使用OK（長時間の加熱は劣化の原因となります）</li><li>食器洗い機使用可。長持ちさせたい場合は冷水での手洗い推奨。</li><li>金たわしや粗いスポンジで強くこすると印刷が剥がれる可能性があります。</li><li>陶器への転写印刷のため、細部がややぼやけたり色味に若干の差異が生じる場合がございます。</li></ul>
+          </div></details></div></article>
+<svg class="trail r" viewBox="0 0 375 150" aria-hidden="true"><use href="#paw" style="--i:0" width="21" height="21" transform="translate(55.9 13.0) rotate(172) translate(-10.5 -10.5)"/><use href="#paw" style="--i:1" width="21" height="21" transform="translate(52.8 48.7) rotate(143) translate(-10.5 -10.5)"/><use href="#paw" style="--i:2" width="21" height="21" transform="translate(87.6 55.0) rotate(112) translate(-10.5 -10.5)"/><use href="#paw" style="--i:3" width="21" height="21" transform="translate(114.3 78.3) rotate(99) translate(-10.5 -10.5)"/><use href="#paw" style="--i:4" width="21" height="21" transform="translate(148.5 66.0) rotate(94) translate(-10.5 -10.5)"/><use href="#paw" style="--i:5" width="21" height="21" transform="translate(178.6 84.2) rotate(94) translate(-10.5 -10.5)"/><use href="#paw" style="--i:6" width="21" height="21" transform="translate(212.3 71.4) rotate(97) translate(-10.5 -10.5)"/><use href="#paw" style="--i:7" width="21" height="21" transform="translate(240.9 92.8) rotate(104) translate(-10.5 -10.5)"/><use href="#paw" style="--i:8" width="21" height="21" transform="translate(276.7 88.3) rotate(115) translate(-10.5 -10.5)"/><use href="#paw" style="--i:9" width="21" height="21" transform="translate(295.5 118.6) rotate(130) translate(-10.5 -10.5)"/><use href="#paw" style="--i:10" width="21" height="21" transform="translate(328.5 131.4) rotate(145) translate(-10.5 -10.5)"/></svg>
+<article class="g canvas" id="canvas"><div class="ph"><img class="main rv" src="goods-canvas.jpg" alt="棚に飾ったミニキャンバス" loading="lazy"><img class="sub rv" src="goods-canvas2.jpg" alt="長方形と正方形のミニキャンバス" loading="lazy"></div><div class="tx rv"><h3>ミニキャンバス</h3><p class="price"><span>正方形</span>¥6,500<br><span>長方形</span>¥6,200</p><p>デスクや棚にちょこんと飾れる<br>可愛らしいミニキャンバス。<br>プレゼントとしても<br>お選びいただいています。</p></div><div class="de rv"><details><summary>くわしい説明を見る</summary><div class="more">
+            <h4>サイズ</h4>
+            <ul class="dots"><li>正方形：18cm × 18cm（厚み約2cm）壁掛け金具＆紐付き</li><li>長方形：18cm × 14cm（厚み約2cm）壁掛け金具＆紐付き</li></ul>
+            <h4>注意事項</h4>
+            <ul class="dots"><li>作品を縮小しますので、線の細部がややぼやけて見えたり色味に若干の違いが生じる場合がございます。</li></ul>
+          </div></details></div></article>
+<svg class="trail l" viewBox="0 0 375 150" aria-hidden="true"><use href="#paw" style="--i:0" width="21" height="21" transform="translate(333.7 16.1) rotate(195) translate(-10.5 -10.5)"/><use href="#paw" style="--i:1" width="21" height="21" transform="translate(306.1 36.9) rotate(220) translate(-10.5 -10.5)"/><use href="#paw" style="--i:2" width="21" height="21" transform="translate(290.2 68.0) rotate(245) translate(-10.5 -10.5)"/><use href="#paw" style="--i:3" width="21" height="21" transform="translate(255.0 62.2) rotate(259) translate(-10.5 -10.5)"/><use href="#paw" style="--i:4" width="21" height="21" transform="translate(225.7 82.6) rotate(264) translate(-10.5 -10.5)"/><use href="#paw" style="--i:5" width="21" height="21" transform="translate(192.9 69.5) rotate(265) translate(-10.5 -10.5)"/><use href="#paw" style="--i:6" width="21" height="21" transform="translate(162.8 88.8) rotate(262) translate(-10.5 -10.5)"/><use href="#paw" style="--i:7" width="21" height="21" transform="translate(128.6 78.8) rotate(256) translate(-10.5 -10.5)"/><use href="#paw" style="--i:8" width="21" height="21" transform="translate(103.6 103.8) rotate(246) translate(-10.5 -10.5)"/><use href="#paw" style="--i:9" width="21" height="21" transform="translate(68.5 106.4) rotate(231) translate(-10.5 -10.5)"/><use href="#paw" style="--i:10" width="21" height="21" transform="translate(58.5 140.6) rotate(215) translate(-10.5 -10.5)"/></svg>
+<article class="g data" id="data"><div class="ph"><img class="main rv" src="goods-data.jpg" alt="4点の作品" loading="lazy"></div><div class="tx rv"><h3>原寸サイズ画像データ</h3><p class="price">¥3,000</p><p>デスクトップの壁紙・印刷・<br>グッズ自作など、<br>自由にご活用いただけます。</p></div><div class="de rv"><details><summary>くわしい説明を見る</summary><div class="more">
+            <h4>データについて</h4>
+            <ul class="dots"><li>データ形式：JPEG</li><li>Mサイズキャンバスの場合は5,000px × 5,000px程度。</li><li>Googleドライブの専用URLにてお渡しします。</li></ul>
+            <h4>注意事項</h4>
+            <ul class="dots"><li>二次加工・二次配布・販売・商用利用は禁止となります。</li></ul>
+          </div></details></div></article>
+<div class="c"></div>
+</section>
+<section class="photos"><div class="pt rv"><h2 id="photos">うちの子と一緒に</h2><p>こんなにも愛おしいお写真を<br>シェアしてくださり、<br>本当にありがとうございます。</p></div>
+  <div class="cp"><img class="p1 rv" src="customer-c.jpg" alt="お客様のお写真" loading="lazy"><img class="p2 rv" src="customer-a.jpg" alt="お客様のお写真" loading="lazy"><img class="p3 rv" src="customer-d.jpg" alt="お客様のお写真" loading="lazy"><img class="p4 rv" src="customer-b.jpg" alt="お客様のお写真" loading="lazy"></div>
+  <div class="msg rv"><p>うちの子と共に過ごす日常の一コマに、<br>私がお作りしたグッズが<br>寄り添っている姿を<br>見せていただけること、<br>作家として胸がいっぱいになります。</p><p>うちの子と過ごす毎日が、いつまでも<br>温かく幸せなものでありますように。</p></div>
+</section>
+<section class="flow"><h2 id="flow" class="rv">ご注文の流れ</h2>
+  <ol><li class="rv"><b>1</b><div><h3>公式LINEからお申し込み</h3><p>ご希望のグッズ名と個数をメッセージでお知らせください。iPhoneケースの場合は、機種名もお伝えください。</p></div></li><li class="st" aria-hidden="true"><svg class="trail d" viewBox="0 0 44 68" aria-hidden="true"><use href="#paw" style="--i:0" width="17" height="17" transform="translate(27.7 3.9) rotate(144) translate(-8.5 -8.5)"/><use href="#paw" style="--i:1" width="17" height="17" transform="translate(15.4 30.7) rotate(199) translate(-8.5 -8.5)"/><use href="#paw" style="--i:2" width="17" height="17" transform="translate(27.7 53.9) rotate(144) translate(-8.5 -8.5)"/></svg></li><li class="rv"><b>2</b><div><h3>銀行振込でお支払い</h3><p>お支払いは銀行振込のみとなります。ご入金確認後、制作・発送の準備をすすめます。</p></div></li><li class="st" aria-hidden="true"><svg class="trail d" viewBox="0 0 44 68" aria-hidden="true"><use href="#paw" style="--i:0" width="17" height="17" transform="translate(27.7 3.9) rotate(144) translate(-8.5 -8.5)"/><use href="#paw" style="--i:1" width="17" height="17" transform="translate(15.4 30.7) rotate(199) translate(-8.5 -8.5)"/><use href="#paw" style="--i:2" width="17" height="17" transform="translate(27.7 53.9) rotate(144) translate(-8.5 -8.5)"/></svg></li><li class="rv"><b>3</b><div><h3>約3週間でお届け</h3><p>作家の手元で状態を確認してから、送料無料でお届けします。キャンバスと同時のご注文は同梱してお届けします。</p></div></li></ol>
+  <div class="timing rv"><h3>ご注文のタイミングは<br>いつでもOKです</h3><ul><li>作品のオーダー時に、キャンバスと一緒に</li><li>作品の完成後、完成画を確認してから</li><li>必要になったタイミングでいつでも</li></ul><p>ご注文期限：作品の完成日より2年以内</p></div>
+</section>
+<section class="qa"><div><h2 id="faq" class="rv">よくあるご質問</h2><div class="faq rv">
+        <details><summary>デザインのリクエストはできますか？</summary><div class="more"><p>基本的にグッズのデザインは作家にお任せとなります。ご要望がある場合はデザイン料3,000円〜にて承りますのでご相談ください。デザイン案や修正などご要望が重なる度に追加料金が発生しますのでご了承ください。</p></div></details>
+        <details><summary>ラッピングはできますか？</summary><div class="more"><p>ラッピングサービスは承っておりません。作家の手元で状態を確認したうえで、簡易梱包にてお届けします。あらかじめご了承ください。</p></div></details>
+        <details><summary>注文できる期限はありますか？</summary><div class="more"><p>作品の完成日より2年以内にご注文いただけます。</p></div></details>
+        <details><summary>対応しているiPhoneの機種は？</summary><div class="more"><p>古い機種や最新機種にはお取り扱いがない場合がございます。現在のラインナップをお知らせしますので、お気軽にお問い合わせください。</p></div></details></div></div><div><h2 id="notes" class="rv">注意事項</h2><div class="rv"><ul class="dots">
+        <li>印刷物のため、キャンバスや画面で見る作品と比べ若干色味が異なる場合がございます。</li>
+        <li>「うちの子グッズ」は、日常の中にアートを取り入れることをコンセプトにご提供している製品です。印刷の精密さや耐久性を重視される方にはご希望に添えない場合がございます。</li>
+        <li>作品を縮小して印刷するため、細部の鮮明さが若干失われる可能性があります。</li>
         <li>印刷所の都合により商品の欠品・廃盤が発生した場合は、代替品または返金にて対応いたします。</li>
         <li>お客様都合での返品・交換はお受けしておりません。</li>
-        <li>商品到着後3日以内に破損・不具合がある場合は、お写真を添えてご連絡ください。</li>
-      </ul>
-    </div>
-  </div>
-</section>
-
-<!-- CTA -->
-<div class="cta-section">
-  <div class="cta-inner reveal">
-    <span class="section-en">Contact</span>
-    <p class="cta-message">あなたとうちの子にとって、<br>ほっと心があたたまる<br>特別なひとときを。</p>
-    <p class="cta-sub">ご質問・お申し込みはお気軽に<br>公式LINEへメッセージをどうぞ。</p>
-    <a href="https://lin.ee/y6cB8t5" class="cta-btn">公式 LINE でお申し込み</a>
-  </div>
-</div>
-
-<!-- ボタン下の大きな写真 -->
-<div class="photo-cta-wrap">
-  <img src="cta-photo.jpg" alt="メモリアルアート作品">
-  <div class="photo-cta-overlay"></div>
-</div>
-
-<footer>
-  <p>© yoda pet art — 一生に一枚のメモリアルアート</p>
-</footer>
-
+        <li>破損・不具合がある場合は、商品到着後7日以内に、お写真を添えてご連絡ください。</li>
+      </ul></div></div></section>
+<section class="end"><img class="family rv" src="cta-photo.jpg" width="1800" height="600" alt="たくさんのワンちゃんが並んだ作品" loading="lazy">
+  <svg class="trail r" viewBox="0 0 375 150" aria-hidden="true"><use href="#paw" style="--i:0" width="21" height="21" transform="translate(55.9 13.0) rotate(172) translate(-10.5 -10.5)"/><use href="#paw" style="--i:1" width="21" height="21" transform="translate(52.8 48.7) rotate(143) translate(-10.5 -10.5)"/><use href="#paw" style="--i:2" width="21" height="21" transform="translate(87.6 55.0) rotate(112) translate(-10.5 -10.5)"/><use href="#paw" style="--i:3" width="21" height="21" transform="translate(114.3 78.3) rotate(99) translate(-10.5 -10.5)"/><use href="#paw" style="--i:4" width="21" height="21" transform="translate(148.5 66.0) rotate(94) translate(-10.5 -10.5)"/><use href="#paw" style="--i:5" width="21" height="21" transform="translate(178.6 84.2) rotate(94) translate(-10.5 -10.5)"/><use href="#paw" style="--i:6" width="21" height="21" transform="translate(212.3 71.4) rotate(97) translate(-10.5 -10.5)"/><use href="#paw" style="--i:7" width="21" height="21" transform="translate(240.9 92.8) rotate(104) translate(-10.5 -10.5)"/><use href="#paw" style="--i:8" width="21" height="21" transform="translate(276.7 88.3) rotate(115) translate(-10.5 -10.5)"/><use href="#paw" style="--i:9" width="21" height="21" transform="translate(295.5 118.6) rotate(130) translate(-10.5 -10.5)"/><use href="#paw" style="--i:10" width="21" height="21" transform="translate(328.5 131.4) rotate(145) translate(-10.5 -10.5)"/></svg>
+  <h2 class="rv">あなたとうちの子にとって<br>ほっと心があたたまる<br>特別なひとときを</h2><p class="rv">ご質問・お申し込みはお気軽に<br>公式LINEへメッセージをどうぞ。</p><a class="btn" href="https://lin.ee/y6cB8t5">公式LINEでお申し込み</a>
+  <p class="foot"><a href="https://yd-petart.studio.site">yodaのホームページ</a></p></section>
+<section class="shop"><details id="shop"><summary>特定商取引法に基づく表記</summary><dl><div><dt>販売業者</dt><dd>小林智子（屋号：yd_artworks／活動名：yoda）</dd></div><div><dt>所在地・電話番号</dt><dd>ご請求があれば、メールまたは公式LINEで遅滞なくお知らせします。<a href="https://lin.ee/y6cB8t5">公式LINE</a>からご連絡ください。</dd></div><div><dt>お問い合わせ先</dt><dd><a href="https://lin.ee/y6cB8t5">公式LINE</a></dd></div><div><dt>販売価格</dt><dd>各商品に表示している金額（税込）</dd></div><div><dt>送料</dt><dd>無料</dd></div><div><dt>商品代金以外の費用</dt><dd>お振込みの手数料はお客様のご負担となります。<br>デザインのご要望がある場合は、デザイン料3,000円〜を承ります。金額はお申し込みの前にお知らせします。</dd></div><div><dt>お支払い方法・時期</dt><dd>銀行振込（前払い）。ご注文内容のご案内をお送りしてから、1週間以内にお振込みください。</dd></div><div><dt>お届けの時期</dt><dd>ご入金の確認後、約3週間でお届けします。<br>画像データは、ご入金の確認後、約3週間以内にGoogleドライブの専用URLでお渡しします。</dd></div><div><dt>お申し込みの期間</dt><dd>作品の完成日より2年以内</dd></div><div><dt>返品・キャンセルについて</dt><dd><b>お客様のご都合による返品・交換は、お受けしておりません。</b><br>ご入金後のお客様のご都合によるキャンセルも、お受けしておりません。</dd></div><div><dt>破損・不具合があった場合</dt><dd>商品到着後7日以内に、お写真を添えて公式LINEへご連絡ください。送料は当方の負担で、交換いたします。交換ができない場合は返金いたします。</dd></div><div><dt>欠品・廃盤の場合</dt><dd>代替品または返金にて対応いたします。</dd></div><div><dt>画像データをご覧いただける環境</dt><dd>JPEG画像を開けるスマートフォン・パソコン</dd></div></dl></details></section>
+</main>
 <script>
-  const observer = new IntersectionObserver((entries) => {
-    entries.forEach(entry => {
-      if (entry.isIntersecting) entry.target.classList.add('visible');
-    });
-  }, { threshold: 0.1 });
-  document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+(function(){
+  var d=document,b=d.querySelector('.menu-btn'),m=d.getElementById('menu');
+  function set(o){m.hidden=!o;b.setAttribute('aria-expanded',o)}
+  b.addEventListener('click',function(e){e.stopPropagation();set(m.hidden)});
+  d.addEventListener('click',function(e){if(!m.contains(e.target)||e.target.closest('a'))set(false)});
+  d.addEventListener('keydown',function(e){if(e.key==='Escape'&&!m.hidden){set(false);b.focus()}});
+  var s=d.getElementById('shop');
+  d.querySelector('.menu a[href="#shop"]').addEventListener('click',function(){s.open=true});
+  if(location.hash==='#shop')s.open=true;
+  var r=d.querySelectorAll('.rv,.trail');
+  if(!('IntersectionObserver' in window)){r.forEach(function(e){e.classList.add('on')});return}
+  var o=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('on');o.unobserve(e.target)}})},{rootMargin:'0px 0px -9% 0px'});
+  r.forEach(function(e){o.observe(e)});
+})();
 </script>
 </body>
 </html>
